@@ -1,0 +1,3 @@
+[target.armv7-unknown-linux-uclibceabihf]
+linker = "/home/hao/projects/luckfox-pico/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/bin/arm-rockchip830-linux-uclibcgnueabihf-gcc"
+# 链接库通过 build.rs 处理
